@@ -235,6 +235,7 @@ nav:
           - CXL 3.0 Fabric Implementation Guide: infrastructure/homelab/cxl_30_fabric_implementation_guide.md
           - Cooling Zen 5 Blackwell Clusters: infrastructure/homelab/cooling_zen_5_blackwell_clusters.md
           - Future-Proof Homelab Server Builds: infrastructure/homelab/future_proof_homelab_server_builds.md
+          - Enterprise Homelab Hardware Evolution: infrastructure/homelab/enterprise_homelab_hardware_evolution.md
       - Smart Home Hardware:
           - Smart Home Edge AI Unleashed: infrastructure/smart_home/smart_home_edge_ai_unleashed.md
 
